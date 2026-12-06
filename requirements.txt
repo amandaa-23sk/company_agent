@@ -1,0 +1,28 @@
+# Core LangChain (0.3.x: AgentExecutor without LangGraph)
+langchain>=0.3.0,<1.0.0
+langchain-core>=0.3.0,<1.0.0
+langchain-community>=0.3.0,<1.0.0
+langchain-text-splitters>=0.3.0,<1.0.0
+
+# OpenAI, Groq & Google Gemini LLMs / Embeddings
+langchain-openai>=0.2.0,<1.0.0
+langchain-groq>=0.2.0,<1.0.0
+langchain-google-genai>=2.0.0,<4.0.0
+
+# Chroma Vector Store (RAG) & PDF Document Loading
+langchain-chroma>=0.1.4,<1.0.0
+chromadb>=0.5.0
+pypdf>=4.0.0
+
+# Tavily Web Search Tool
+langchain-tavily>=0.1.0,<1.0.0
+tavily-python>=0.5.0
+
+# PostgreSQL Database Tool & Data Handling
+psycopg2-binary>=2.9.9
+sqlalchemy>=2.0.0
+pandas>=2.0.0
+
+# Environment Variables & Jupyter Notebook Kernel
+python-dotenv>=1.0.0
+ipykernel>=6.0.0
